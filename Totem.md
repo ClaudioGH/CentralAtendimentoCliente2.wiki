@@ -6,13 +6,13 @@ A seguir veja de forma mais resumida sobre os commits da mesa de atendimento e o
 
 27/04/2022 - Criação e Detalhamento do Totem
 
-06/05/2022 - Reorganização no Sistema e Subtelas adicionadas
+**06/05/2022** - Reorganização no Sistema e Subtelas adicionadas
 
 09/05/2022 - Melhoria nos Códigos
 
 11/05/2022 - Estruturação e Modificação do Código
 
-13/05/2022 - Melhorias nas Funções do Sistema
+**13/05/2022** - Melhorias nas Funções do Sistema
 
 20/05/2022 - Criação da Função GetData ao Totem
 
