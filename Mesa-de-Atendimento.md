@@ -2,7 +2,7 @@ Se trata da interface que o atendente utilizará para exercer o seu trabalho, a 
 saiba os próximos clientes a serem atendidos.
 
 
-Trajetória
+**Trajetória**
 
 A seguir veja de forma mais resumida sobre os commits da mesa de atendimento e o que foi feito nos dias:
 
