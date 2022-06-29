@@ -2,7 +2,7 @@ O totem é uma tela especializada no atendimento que estará próxima a porta da
 
 **Trajetória**
 
-A seguir veja de forma mais resumida sobre os commits da mesa de atendimento e o que foi feito nos dias:
+A seguir veja de forma mais resumida sobre os commits do Totem e o que foi feito nos dias:
 
 27/04/2022 - Criação e Detalhamento do Totem
 
