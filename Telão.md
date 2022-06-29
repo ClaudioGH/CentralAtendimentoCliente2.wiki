@@ -2,6 +2,8 @@ O telão é responsável pela visualização dos clientes sobre o estado do aten
 
 **Trajetória**
 
+A seguir veja de forma mais resumida sobre os commits do Telão e o que foi feito nos dias:
+
 27/04/2022 - Criação do Telão e Primeiros Códigos 
 
 04/05/2022 - Pequenos avanços e ajustes no Telão
