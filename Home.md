@@ -1,34 +1,38 @@
 Essa wiki é dedicada as Branches e ao funcionamento da CAC, mostrando suas funções e trajetória até então
 
-**Mesa de Atendimento**
-Sobre
-Se trata da interface que o atendente utilizará para exercer o seu trabalho, a partir de funções como chamar próximo cliente, pular cliente e adicionar funcionário.
+**Sobre o Projeto**
 
-**Funcionamento**
-A tela de atendimento utiliza do Framework Bootstrap. O usuário pode a partir dessa tela de atendimento, ter o registro sobre os dados do sistema, de forma com que ele 
-saiba os próximos clientes a serem atendidos.
+O Projeto CAC(Central de Atendimento ao Cliente) tem como objetivo facilitar os serviços e atividades da secretaria através de um sistema que monitora e realiza atendimento para quem o usa.
 
-**Trajetória**
-A seguir veja de forma mais resumida sobre os commits da mesa de atendimento e o que foi feito nos dias:
+Isso será feito a partir de um sistema que engloba todos os diretórios dele, e com eles os colaboradores internos terão acesso às ferramentas e funcionalidades da CAC
+  
+Além da facilidade a CAC será dinâmica, com telas simples e de fácil entendimento, e um sistema responsivo tanto ao cliente quanto aos funcionários.
 
-27/04/2022 - Criação da Mesa de Atendimento
-04/05/2022 - Começo da Criação do Projeto, e Inserção de Imagens para Interface
-09/05/2022 - Primeiras Funções da Mesa de Atendimento
-16/05/2022 - Reajustes e Avanços no Código, e Começo do uso do Framework Bootstrap
-18/05/2022 - Novas imagens para funções no Sistema e Adição das Funções "Buscar senha e Salvar senha"
-18/05/2022 - Melhoras na Mesa de Atendimento e Microajustes no Sistema
-19/05/2022 - Criação do Proxy para o consumo da API no sistema
-20/05/2022 - Coleta de Dados melhorada a um nível Global
-23/05/2022 - Melhora na experiência do usuário na parte de Busca
-25/05/2022 - Visualização interna de Informações do usuário atendido
-30/05/2022 - Melhora na Sintaxe e Lógica do Código
-01/06/2022 - Visualização externa de Informações do usuário atendido
-02/06/2022 - Primeiros Testes dos Arrays através dos Códigos 
-03/06/2022 - Refatoração na parte do atendimento do Sistema e Remoção da necessidade do Proxy
-07/06/2022 - Melhor Elaboração das Funções, Mesclagem de Códigos e Melhoras no Guichê
-08/06/2022 - Refatoração do Guichê da Mesa de Atendimento
-10/06/2022 - Refatoração de Funções para o Sistema
-13/06/2022 - Criação do campo para View do Login
-15/06/2022 - Inicialização e Funcionamento da Tela de Login
-20/06/2022 - Adição do Layout da Tela de Configurações, Mudanças na Interface
-22/06/2022 - Melhoria na Navegação do Usuário
+**Integrantes do Projeto**
+
+A CAC foi feita pela equipe DDS-7 no SENAI Vitória - ES (Unidade Beira-mar) composta pelos seguintes integrantes:
+
+_Caio Henrique Donat_ - Líder e Gerente do Projeto
+
+_Gustavo Endringer Pereira e Flávio Batista dos Santos Menezes_ - Frontend
+
+_Enderson Pereira Barcelos_ - Estruturação do Banco de Dados e Hospedagem
+
+_Lucas Pereira Jorge_ - Tester
+
+_Claudionor Bremenkamp Camponez_ - Documentação
+
+**Recursos Utilizados**
+
+A linguagem da CAC foi feita com a Linguagem PHP utilizando além do PHP as seguintes linguagens:
+* Html
+* Css
+* Javascript
+* Framework Bootstrap e Laravel
+
+Em questão de aplicativos adotou-se o Insomnia no projeto para o teste manual de dados, já no versionamento foi usado o Git com Github.
+
+E por fim na parte de banco de dados e bibliotecas a CAC utilizou do:
+* Carbon
+* Eloquent ORM
+* MySQL
