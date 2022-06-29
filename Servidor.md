@@ -4,3 +4,4 @@ O Servidor é a estrutura principal das branches, com ele os demais diretórios 
 **Trajetória**
 
 A seguir veja de forma mais resumida sobre os commits do Servidor e o que foi feito nos dias:
+
